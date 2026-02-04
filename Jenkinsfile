@@ -9,7 +9,7 @@ pipeline {
     stages {
         stage('Checkout Code') {
             steps {
-                git branch: 'main', url: 'https://github.com/your-username/flask-docker-jenkins.git'
+                git branch: 'main', url: 'https://github.com/rakeshyadav1289/flask-docker-jenkins.git'
             }
         }
 
